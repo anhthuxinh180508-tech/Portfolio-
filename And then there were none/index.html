@@ -520,6 +520,11 @@
       <div class="relative rounded-2xl deco-frame bg-[#070b10] overflow-hidden shadow-2xl p-4 flex items-center justify-center">
         <img src="./Poster.webp" alt="Poster Nhân Vật" style="max-width: 100%; height: auto; border-radius: 8px;" />
       </div>
+      <div class="flex justify-end">
+        <button onclick="goToStage(3)" class="px-6 py-3 rounded-xl bg-crimson hover:bg-crimsonBright border border-brass/65 text-parchment font-display font-bold text-xs tracking-[0.2em] shadow-lg transition">
+          CONTINUE TO NIGHT ONE →
+        </button>
+      </div>
     </section>
 
     <!-- =================================================================== -->
@@ -982,8 +987,8 @@
           heading: 'AN INVITATION',
           paragraphs: [
             'My dear Guest,',
-            'You are cordially invited to spend a private weekend at Soldier Island off the coast of Devon. Every arrangement has been made for your passage aboard the launch from Sticklehaven.',
-            'Ten carefully chosen strangers will gather in the drawing room tonight. Watch closely from the shadows—every face carries a debt that the courts could never collect.'
+            'We invite you to spend a private weekend at Soldier Island off the coast of Devon. All arrangements are set for your boat passage from Sticklehaven, and the mainland will remain out of reach until Monday.',
+            'Ten strangers will gather in the drawing room tonight. None of them know why they were chosen, and none of them suspect what awaits them. Watch them closely from the shadows, because the truth behind this gathering will only surface once the storm closes in.'
           ],
           declineText: 'NO — DECLINE'
         },
@@ -991,9 +996,9 @@
           tag: 'SECOND DISPATCH • MARKED URGENT',
           heading: 'SECOND & FINAL NOTICE',
           paragraphs: [
-            'You cannot refuse Soldier Island so easily.',
-            'The motor launch is already waiting at the quay, and the barometer is falling fast. The other nine guests have already taken their places across the water.',
-            'A storm is closing in over the Devon cliffs. Step aboard before the tide seals the cove.'
+            'You cannot refuse Soldier Island!',
+            'The boat engine is already running at the pier, and the wind is picking up fast. Nine other guests have reached the house across the water.',
+            'Dark clouds are covering the Devon cliffs. Step onto the boat now, because the high tide will soon cut the island off from the shore.'
           ],
           declineText: 'STILL DECLINE'
         },
@@ -1002,8 +1007,8 @@
           heading: 'THE BOAT HAS ALREADY DEPARTED',
           paragraphs: [
             'There is no returning to the mainland now.',
-            'Your name is already inscribed on the parlor register, and ten tiny porcelain soldiers stand waiting upon the dining table.',
-            'Take your seat in the gallery. The gramophone needle is about to drop.'
+            'Your name is already written in the hall guestbook, and ten tiny porcelain soldiers stand waiting upon the dining table.',
+            'Take your seat in the gallery. The record player needle is about to drop.'
           ],
           declineText: null
         }
@@ -1158,14 +1163,14 @@
           remaining: '9 OF 10',
           crimesHeading: 'THE CRIMES HE ESCAPED',
           narrativeLines: [
-            'Anthony Marston died minutes after raising a reckless toast in the drawing room — poisoned by a lethal dose of potassium cyanide slipped into his whisky tumbler.',
-            'Before any guest could reach him, his laughter snapped into violent asphyxiation. His glass shattered across the stone hearth, and he fell lifeless on the floor.'
+            'Anthony Marston died minutes after raising a careless toast in the drawing room, poisoned by a fatal dose of potassium cyanide mixed into his whisky glass.',
+            'Before anyone in the room could reach him, his laughter turned into sudden choking. The glass slipped from his hand and broke against the stone fireplace, and he collapsed dead onto the floor.'
           ],
           criminalCounts: [
-            { count: 'COUNT I • VEHICULAR HOMICIDE', title: 'John Combes (Aged 4)', detail: 'Drove his sports car at reckless speed through a narrow Cambridge lane, striking and killing four-year-old John Combes on impact.' },
+            { count: 'COUNT I • VEHICULAR HOMICIDE', title: 'John Combes (Aged 4)', detail: 'Drove his sports car at high speed through a narrow Cambridge lane, striking and killing four-year-old John Combes on impact.' },
             { count: 'COUNT II • VEHICULAR HOMICIDE', title: 'Lucy Combes (Aged 7)', detail: 'In the same high-speed collision, struck down John’s sister, Lucy Combes — ending two innocent childhood lives in a single afternoon.' },
-            { count: 'COUNT III • OBSTRUCTION & PRIVILEGE', title: 'Escaped Justice Through Wealth', detail: 'Sheltered by money, social prestige, and a careless courtroom, he walked away with only a minor fine and a temporary licence suspension.' },
-            { count: 'COUNT IV • MORAL DEPRAVITY', title: 'Complete Lack of Remorse', detail: 'Expressed zero guilt for either child, dismissing two dead children as “beastly bad luck” moments before cyanide claimed him.' }
+            { count: 'COUNT III • OBSTRUCTION & PRIVILEGE', title: 'Escaped justice through wealth', detail: 'Sheltered by money, social prestige, and a careless courtroom, he walked away with only a minor fine and a temporary licence suspension.' },
+            { count: 'COUNT IV • MORAL DEPRAVITY', title: 'Complete lack of remorse', detail: 'Expressed zero guilt for either child, dismissing two dead children as “beastly bad luck” moments before cyanide claimed him.' }
           ]
         },
         {
@@ -1187,10 +1192,10 @@
             'She slipped quietly into a fatal coma overnight and never woke at dawn — while a second porcelain figure vanished from the dining room table.'
           ],
           criminalCounts: [
-            { count: 'COUNT I • CONSPIRACY TO MURDER', title: 'Plot Against Miss Jennifer Brady', detail: 'Conspired with her husband Thomas Rogers to hasten the death of their elderly, ailing employer.' },
-            { count: 'COUNT II • WITHHOLDING CARE', title: 'Denied Vital Heart Medicine', detail: 'Deliberately failed to administer life-saving heart medication during a severe nocturnal attack.' },
-            { count: 'COUNT III • FINANCIAL MOTIVE', title: 'Inherited Legacy', detail: 'Acted to secure the modest inheritance left to the couple under Miss Brady’s will.' },
-            { count: 'COUNT IV • CONCEALMENT', title: 'Staged Natural Death', detail: 'Blamed storm conditions for failing to summon a doctor in time, escaping prosecution in 1929.' }
+            { count: 'COUNT I • CONSPIRACY TO MURDER', title: 'Plot against Miss Jennifer Brady', detail: 'Worked with her husband, Thomas Rogers, to speed up the death of their sick, elderly employer, Jennifer Brady.' },
+            { count: 'COUNT II • WITHHOLDING CARE', title: 'Denied vital heart medicine', detail: 'Deliberately failed to administer life-saving heart medication during a severe nocturnal attack.' },
+            { count: 'COUNT III • FINANCIAL MOTIVE', title: 'Inherited legacy', detail: 'Acted to secure the modest inheritance left to the couple under Miss Brady’s will.' },
+            { count: 'COUNT IV • CONCEALMENT', title: 'Staged natural death', detail: 'Blamed storm conditions for failing to summon a doctor in time, escaping prosecution in 1929.' }
           ]
         },
         {
@@ -1208,14 +1213,14 @@
           remaining: '7 OF 10',
           crimesHeading: 'THE CRIMES HE ESCAPED',
           narrativeLines: [
-            'Resigned to his fate and declaring that none of them would ever leave Soldier Island alive, General Macarthur sat alone facing the incoming Atlantic swell.',
-            'Dr. Armstrong discovered him slumped peacefully on the terrace bench, killed instantly by a single heavy blow behind the ear.'
+            'Accepting that he was going to die and insisting that none of them would ever leave Soldier Island alive, General Macarthur sat alone looking out at the rising Atlantic waves.',
+            'Dr. Armstrong found his body slumped over the stone bench on the terrace. He had been killed instantly by a single heavy blow to the back of his head, just behind the ear.'
           ],
           criminalCounts: [
-            { count: 'COUNT I • ABUSE OF COMMAND', title: 'Betrayal on the Western Front', detail: 'Used his wartime rank in January 1917 to orchestrate a personal revenge disguised as military duty.' },
+            { count: 'COUNT I • ABUSE OF COMMAND', title: 'Betrayal on the Western front', detail: 'Used his wartime rank in January 1917 to orchestrate a personal revenge disguised as military duty.' },
             { count: 'COUNT II • PREMEDITATED MURDER', title: 'Lieutenant Arthur Richmond', detail: 'Deliberately ordered his wife’s young lover onto a hopeless reconnaissance mission knowing he would not return.' },
-            { count: 'COUNT III • COVER-UP', title: 'Hidden Behind the Fog of War', detail: 'Buried an intentional execution as an honourable battlefield casualty beyond civilian courts.' },
-            { count: 'COUNT IV • SILENT GUILT', title: 'Twenty-Two Years Unpunished', detail: 'Lived in decorated retirement while carrying the unspoken murder for over two decades.' }
+            { count: 'COUNT III • COVER-UP', title: 'Hidden behind the fog of war', detail: 'Buried an intentional execution as an honourable battlefield casualty beyond civilian courts.' },
+            { count: 'COUNT IV • SILENT GUILT', title: 'Twenty-two years unpunished', detail: 'Lived in decorated retirement while carrying the unspoken murder for over two decades.' }
           ]
         },
         {
@@ -1233,14 +1238,14 @@
           remaining: '6 OF 10',
           crimesHeading: 'THE CRIMES HE ESCAPED',
           narrativeLines: [
-            'Rising before breakfast to split kindling in the outhouse, the butler was struck cleanly from behind with a heavy wood chopper.',
-            'Although the dining room door had been locked overnight, only six porcelain figures remained standing on the centerpiece.'
+           'Rising before breakfast to chop kindling in the outhouse, the butler was killed from behind with a heavy wood chopper.',   
+           'Although the dining room door had been locked all night, only six china figures remained standing on the table.'
           ],
           criminalCounts: [
             { count: 'COUNT I • PRINCIPAL INSTIGATOR', title: 'Murder of Miss Jennifer Brady', detail: 'Directed his frightened wife Ethel in withholding critical heart medication from their invalid employer.' },
-            { count: 'COUNT II • CALCULATED NEGLECT', title: 'Allowed Employer to Perish', detail: 'Watched Miss Brady suffer an acute cardiac attack during a storm without summoning medical aid.' },
-            { count: 'COUNT III • GREED', title: 'Legacy Exploitation', detail: 'Collected the inheritance specified in her will immediately following her death on May 6, 1929.' },
-            { count: 'COUNT IV • DECEPTION', title: 'Impeccable Servant Facade', detail: 'Maintained cool composure before doctors and authorities so no inquest was ever opened.' }
+            { count: 'COUNT II • CALCULATED NEGLECT', title: 'Allowed employer to perish', detail: 'Stood by and watched Miss Brady suffer a fatal heart attack during a storm, refusing to go out for a doctor.' },
+            { count: 'COUNT III • GREED', title: 'Legacy exploitation', detail: 'Took the money she left them in her will immediately after her death on May 6, 1929.' },
+            { count: 'COUNT IV • DECEPTION', title: 'Impeccable servant facade', detail: 'Stayed completely calm when speaking to the doctors and police, preventing anyone from opening an investigation into her death.' }
           ]
         },
         {
@@ -1258,14 +1263,14 @@
           remaining: '5 OF 10',
           crimesHeading: 'THE CRIMES SHE ESCAPED',
           narrativeLines: [
-            'Feeling suddenly dizzy after drinking chloral-laced coffee, Emily Brent remained seated alone in the dining room while the others searched the house.',
-            'She was found slumped lifeless in her chair with a fresh hypodermic puncture mark on her neck — and a live bumblebee buzzing against the windowpane.'
+            'After drinking coffee spiked with sleeping drugs, Emily Brent grew dizzy and stayed alone in the dining room while the rest of the guests searched the house.',
+            'When they returned, she was slumped dead in her chair with a syringe puncture on the side of her neck and a live bee hitting against the window glass.'
           ],
           criminalCounts: [
             { count: 'COUNT I • CRUEL DISMISSAL', title: 'Beatrice Taylor (Aged 21)', detail: 'Turned her pregnant young housemaid into the streets without money, shelter, or a character reference.' },
-            { count: 'COUNT II • CALLOUSNESS', title: 'Refused All Mercy', detail: 'Rejected every plea for help even after the girl’s own parents cast her out in shame.' },
-            { count: 'COUNT III • PROXIMATE CAUSE OF DEATH', title: 'Suicide by Drowning', detail: 'Directly drove Beatrice Taylor to throw herself into the river on November 5, 1931.' },
-            { count: 'COUNT IV • SELF-RIGHTEOUSNESS', title: 'Unrepentant Conscience', detail: 'Hid behind scripture and claimed her own conscience remained spotless until her final breath.' }
+            { count: 'COUNT II • CALLOUSNESS', title: 'Refused all mercy', detail: 'Rejected every plea for help even after the girl’s own parents cast her out in shame.' },
+            { count: 'COUNT III • PROXIMATE CAUSE OF DEATH', title: 'Suicide by drowning', detail: 'Directly drove Beatrice Taylor to throw herself into the river on November 5, 1931.' },
+            { count: 'COUNT IV • SELF-RIGHTEOUSNESS', title: 'Unrepentant conscience', detail: 'Hid behind scripture and claimed her own conscience remained spotless until her final breath.' }
           ]
         },
         {
@@ -1288,9 +1293,9 @@
           ],
           criminalCounts: [
             { count: 'COUNT I • JUDICIAL MALICE', title: 'Trial of Edward Seton', detail: 'Delivered a ruthlessly biased summing-up on June 10, 1930 to ensure a guilty verdict.' },
-            { count: 'COUNT II • ABUSE OF THE BENCH', title: 'Sentenced an Innocent Man', detail: 'Used his prestige as England’s “Hanging Judge” to send Seton to the gallows despite real doubt.' },
-            { count: 'COUNT III • UNTOUCHABLE STATUS', title: 'Shielded by the Law', detail: 'Remained wholly immune from criminal prosecution under judicial privilege.' },
-            { count: 'COUNT IV • SECRET OBSESSION', title: 'Architect of Soldier Island', detail: 'Harboured a lifelong sadistic fascination with executing those beyond the reach of the courts.' }
+            { count: 'COUNT II • ABUSE OF THE BENCH', title: 'Sentenced an innocent man', detail: 'Used his prestige as England’s “Hanging Judge” to send Seton to the gallows despite real doubt.' },
+            { count: 'COUNT III • UNTOUCHABLE STATUS', title: 'Shielded by the law', detail: 'Remained wholly immune from criminal prosecution under judicial privilege.' },
+            { count: 'COUNT IV • SECRET OBSESSION', title: 'Architect of Soldier island', detail: 'Harboured a lifelong sadistic fascination with executing those beyond the reach of the courts.' }
           ]
         },
         {
@@ -1312,10 +1317,10 @@
             'The remaining three guests suspected him of being the killer — until his drowned body washed ashore wedged between coastal boulders.'
           ],
           criminalCounts: [
-            { count: 'COUNT I • INTOXICATED SURGERY', title: 'Drunk in the Operating Theatre', detail: 'Entered surgery heavily under the influence of alcohol on March 14, 1925.' },
+            { count: 'COUNT I • INTOXICATED SURGERY', title: 'Drunk in the operating theatre', detail: 'Entered surgery heavily under the influence of alcohol on March 14, 1925.' },
             { count: 'COUNT II • GROSS NEGLIGENCE', title: 'Death of Louisa Mary Clees', detail: 'Fatally botched a routine operation, killing his helpless patient on the operating table.' },
-            { count: 'COUNT III • PROFESSIONAL COVER-UP', title: 'Silenced Witness', detail: 'Relied on hospital solidarity and the loyalty of the assisting nurse to conceal his drunkenness.' },
-            { count: 'COUNT IV • FALSE PRESTIGE', title: 'Harley Street Respectability', detail: 'Built a lucrative medical career atop a buried malpractice death.' }
+            { count: 'COUNT III • PROFESSIONAL COVER-UP', title: 'Silenced witness', detail: 'Relied on hospital solidarity and the loyalty of the assisting nurse to conceal his drunkenness.' },
+            { count: 'COUNT IV • FALSE PRESTIGE', title: 'Harley Street respectability', detail: 'Built a lucrative medical career atop a buried malpractice death.' }
           ]
         },
         {
@@ -1337,10 +1342,10 @@
             'A heavy white marble clock shaped like a bear plummeted from Vera’s bedroom sill, crushing his skull instantly on the stone terrace.'
           ],
           criminalCounts: [
-            { count: 'COUNT I • POLICE CORRUPTION', title: 'Accepted Criminal Bribe', detail: 'Took illicit payment from a powerful gang to fabricate evidence while serving in the CID.' },
+            { count: 'COUNT I • POLICE CORRUPTION', title: 'Accepted criminal bribe', detail: 'Took illicit payment from a powerful gang to fabricate evidence while serving in the CID.' },
             { count: 'COUNT II • WILFUL PERJURY', title: 'Framed James Stephen Landor', detail: 'Swore false testimony in court on October 10, 1928 to convict an innocent man.' },
-            { count: 'COUNT III • WRONGFUL DEATH', title: 'Died in Penal Servitude', detail: 'James Landor died in Dartmoor prison within a year, leaving a shattered family behind.' },
-            { count: 'COUNT IV • DECEPTIVE ARRIVAL', title: 'Posing Under False Name', detail: 'Arrived on Soldier Island pretending to be “Mr. Davis” of South Africa.' }
+            { count: 'COUNT III • WRONGFUL DEATH', title: 'Died in penal servitude', detail: 'James Landor died in Dartmoor prison within a year, leaving a shattered family behind.' },
+            { count: 'COUNT IV • DECEPTIVE ARRIVAL', title: 'Posing under false name', detail: 'Arrived on Soldier Island pretending to be “Mr. Davis” of South Africa.' }
           ]
         },
         {
@@ -1358,14 +1363,14 @@
           remaining: '1 OF 10',
           crimesHeading: 'THE CRIMES HE ESCAPED',
           narrativeLines: [
-            'Standing on the sunlit beach beside Armstrong’s drowned corpse, Vera Claythorne convinced herself that Philip Lombard was the final murderer.',
+            "Standing on the bright beach next to Armstrong's drowned body, Vera Claythorne became certain that Philip Lombard was the last killer left on the island.",
             'Distracting him for a split second, she snatched his own Colt revolver from his pocket and shot him straight through the heart as he lunged forward.'
           ],
           criminalCounts: [
-            { count: 'COUNT I • ABANDONMENT', title: 'East African Expedition (1932)', detail: 'Lost in the bush in February 1932, seized the remaining food and supplies for himself and two companions.' },
-            { count: 'COUNT II • MASS HOMICIDE', title: 'Twenty-One Tribesmen Dead', detail: 'Left twenty-one native bearers behind without provisions to starve to death in the wilderness.' },
-            { count: 'COUNT III • BEYOND JURISDICTION', title: 'Unprosecuted Abroad', detail: 'Escaped British criminal law solely because the atrocity occurred far outside colonial courts.' },
-            { count: 'COUNT IV • OPEN CYNICISM', title: 'Zero Remorse', detail: 'Freely admitted the crime at dinner, arguing that “self-preservation is a man’s first duty.”' }
+            { count: 'COUNT I • ABANDONMENT', title: 'East African expedition (1932)', detail: 'Lost in the bush in February 1932, seized the remaining food and supplies for himself and two companions.' },
+            { count: 'COUNT II • MASS HOMICIDE', title: 'Twenty-one tribesmen dead', detail: 'Left twenty-one native bearers behind without provisions to starve to death in the wilderness.' },
+            { count: 'COUNT III • BEYOND JURISDICTION', title: 'Unprosecuted abroad', detail: 'Escaped British criminal law solely because the atrocity occurred far outside colonial courts.' },
+            { count: 'COUNT IV • OPEN CYNICISM', title: 'Zero remorse', detail: 'Freely admitted the crime at dinner, arguing that “self-preservation is a man’s first duty.”' }
           ]
         },
         {
@@ -1388,9 +1393,9 @@
           ],
           criminalCounts: [
             { count: 'COUNT I • CALCULATED DROWNING', title: 'Cyril Ogilvie Hamilton', detail: 'Encouraged the young boy in her care to swim far out toward a distant rock off Cornwall on August 11, 1935.' },
-            { count: 'COUNT II • DELIBERATE DELAY', title: 'Withheld Timely Rescue', detail: 'Swam deliberately slowly behind him, knowing Cyril would exhaust himself and drown before she reached him.' },
-            { count: 'COUNT III • GREED & PASSION', title: 'Inheritance Plot for Hugo', detail: 'Engineered Cyril’s death so her lover Hugo Hamilton would inherit the wealthy family estate.' },
-            { count: 'COUNT IV • CLEARED AT INQUEST', title: 'Praised as a Brave Governess', detail: 'Escaped suspicion completely and was even commended at the inquest for her “heroic attempt” to save him.' }
+            { count: 'COUNT II • DELIBERATE DELAY', title: 'Withheld timely rescue', detail: 'Swam deliberately slowly behind him, knowing Cyril would exhaust himself and drown before she reached him.' },
+            { count: 'COUNT III • GREED & PASSION', title: 'Inheritance plot for Hugo', detail: 'Engineered Cyril’s death so her lover Hugo Hamilton would inherit the wealthy family estate.' },
+            { count: 'COUNT IV • CLEARED AT INQUEST', title: 'Praised as a brave governess', detail: 'Escaped suspicion completely and was even commended at the inquest for her “heroic attempt” to save him.' }
           ]
         }
       ],
@@ -1530,8 +1535,8 @@
         {
           title: 'I. THE MOTIVE',
           paragraphs: [
-            'From childhood I possessed two contradictory passions: an intense sadistic delight in seeing death inflicted, and an equally fierce, unyielding sense of justice. I could never bear the thought of an innocent person suffering.',
-            'When my physician informed me that my illness was incurable, I resolved to execute one final, grand artistic masterpiece—gathering nine murderers whom the law could never touch, plus Isaac Morris on the mainland who supplied the island’s arrangements, and sentencing them all on Soldier Island.'
+            'Ever since I was a child, two opposite impulses ruled me. I took a cruel pleasure in seeing death inflicted, yet I also held a strict sense of justice and could not bear to see an innocent person suffer.',
+            "When my doctor told me my illness was incurable, I decided to carry out one final plan: gathering nine murderers whom the law could not touch, along with Isaac Morris on the mainland who handled the island's arrangements, and executing them all on Soldier Island."
           ]
         },
         {
@@ -1544,22 +1549,22 @@
         {
           title: 'III. THE RED HERRING & STAGED DEATH',
           paragraphs: [
-            'To move freely about the house without suspicion, I needed to be counted among the dead. I approached the gullible Dr. Armstrong, convincing him that by faking my own murder we could flush out the real killer.',
-            'With a smear of red paint on my forehead and a candlelit room, Armstrong declared me dead. Hours later, I lured him to the cliff edge under the pretext of a secret meeting—and pushed him over into the dark sea. Thus the “red herring” swallowed him.'
+            'To move freely around the house without suspicion, I needed everyone to think I was dead. I approached the gullible Dr. Armstrong and convinced him that faking my murder would help us trap the real killer.',
+            'With a smear of red mud on my forehead in a dimly lit room, Armstrong declared me dead. Hours later, I lured him to the edge of the cliff for a secret meeting and pushed him into the dark sea. That was how the "red herring" swallowed him.'
           ]
         },
         {
           title: 'IV. THE LOCKED-ROOM SUICIDE',
           paragraphs: [
-            'After dropping the marble bear onto Blore and watching Vera shoot Lombard on the beach, I prepared the noose in her bedroom. Psychological exhaustion did the rest. Once she had hanged herself, I stepped out, neatly pushed her overturned chair back against the wall, and returned to my own room.',
-            'I tied an elastic cord from Lombard’s revolver to my spectacles and looped it around the door handle. Lying back upon the bed with a handkerchief over my hand, I pulled the trigger. As my hand fell slack, the elastic snapped the revolver cleanly out into the hallway—leaving Scotland Yard with an eternal, unsolvable mystery.'
+            'After crushing Blore with the marble bear and watching Vera shoot Lombard on the beach, I set up the noose in her bedroom and waited for her broken nerves to do the rest. Once she had hanged herself, I stepped inside, set her overturned chair neatly against the wall, and walked back to my room.',
+            'I tied an elastic cord from Lombard\'s revolver to my eyeglasses, looping it through the door handle. Lying on the bed with a handkerchief wrapped around my hand, I fired. When my hand dropped, the elastic pulled the gun out into the corridor, leaving Scotland Yard with a locked-room mystery they could never explain.'
           ]
         },
         {
           title: 'V. THE FINAL VERDICT',
           paragraphs: [
-            'Even after death, three clues will remain to taunt the police: first, the clear moral grading of the victims’ guilt; second, the curious disappearance of Dr. Armstrong before the “red herring” verse; and third, the mark of Cain upon my own brow.',
-            'Ten guilty souls came to Soldier Island. Ten sentences have been carried out. When the sea washes this bottle ashore, the world will finally know why there were none.'
+            'Even after I am dead, three clues will remain for the police to puzzle over: the deliberate order of the victims\' guilt, Dr. Armstrong\'s disappearance before the "red herring" verse, and the mark of Cain on my forehead.',
+            'Ten murderers came to Soldier Island, and ten sentences have now been carried out. When the tide carries this bottle ashore, the world will finally know how and why there were none.'
           ]
         }
       ]
@@ -1977,7 +1982,7 @@
       } else if (s.hairStyle === 'bob') {
         hairSvg = `<path d="M40,88 Q36,42 70,34 Q104,42 100,88 Q94,96 89,84 Q92,52 70,48 Q48,52 51,84 Q46,96 40,88 Z" fill="${s.hair}" stroke="#24130c" stroke-width="1.2"/>`;
       } else if (s.hairStyle === 'bun') {
-        hairSvg = `<circle cx="70" cy="30" r="13" fill="s.hair"stroke="#595d63"stroke-width="1.2"/><pathd="M44,64Q44,3670,35Q96,3696,64Q86,4670,47Q54,4644,64Z"fill="{s.hair}"/>`;
+        hairSvg = `<circle cx="70" cy="30" r="13" fill="${s.hair}" stroke="#595d63" stroke-width="1.2"/><path d="M44,64 Q44,36 70,35 Q96,36 96,64 Q86,46 70,47 Q54,46 44,64 Z" fill="${s.hair}"/>`;
       } else {
         hairSvg = `<path d="M45,62 Q43,34 70,32 Q97,34 95,62 Q86,44 70,45 Q54,44 45,62 Z" fill="${s.hair}" stroke="rgba(0,0,0,0.45)" stroke-width="1.2"/>`;
       }
@@ -1986,13 +1991,13 @@
         <div class="relative w-full h-full overflow-hidden bg-[#2b2620] ${emoClass}">
           <svg viewBox="0 0 140 170" class="w-full h-full" preserveAspectRatio="xMidYMid slice" style="filter: ${filterStyle};">
             <defs>
-              <radialGradient id="bg-guestId-{emotion}" cx="50%" cy="38%" r="72%">
+              <radialGradient id="bg-${guestId}-${emotion}" cx="50%" cy="38%" r="72%">
                 <stop offset="0%" stop-color="#5a5042"/>
                 <stop offset="65%" stop-color="#352f27"/>
                 <stop offset="100%" stop-color="#1a1714"/>
               </radialGradient>
             </defs>
-            <rect width="140" height="170" fill="url(#bg-guestId-{emotion})"/>
+            <rect width="140" height="170" fill="url(#bg-${guestId}-${emotion})"/>
             <rect x="4" y="4" width="132" height="162" fill="none" stroke="#C5A467" stroke-opacity="0.34" stroke-width="1"/>
             <path d="M12,170 Q18,120 50,113 L90,113 Q122,120 128,170 Z" fill="${s.coat}" stroke="#120f0d" stroke-width="1.5"/>
             <polygon points="56,113 84,113 70,148" fill="${s.shirt}"/>
@@ -2006,7 +2011,7 @@
             <path d="${browL}" fill="none" stroke="#1c1510" stroke-width="2.1" stroke-linecap="round"/>
             <path d="${browR}" fill="none" stroke="#1c1510" stroke-width="2.1" stroke-linecap="round"/>
             <path d="M70,74 L67,85 L72,86" fill="none" stroke="#5b3e2c" stroke-width="1.4" stroke-linecap="round"/>
-            <path d="mouth"fill="{emotion === 'laughing' || emotion === 'panicked' || emotion === 'choking' ? '#361614' : 'none'}" stroke="#361614" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="${mouth}" fill="${emotion === 'laughing' || emotion === 'panicked' || emotion === 'choking' ? '#361614' : 'none'}" stroke="#361614" stroke-width="1.8" stroke-linecap="round"/>
             ${sweat}
             ${hairSvg}
             ${propSvg}
@@ -2966,11 +2971,13 @@ function restoreSavedCast() {
     const S2_SLIDE_DURATION_MS = 10000;
 
     function initStage2() {
-      state.s2Index = 0;
-      state.s2Playing = true;
-      document.getElementById('s2-play-btn').textContent = 'PAUSE';
       RadioEngine.setStormAmbience(0.14, 0.10, 0, 0.8);
       RadioEngine.startDossierAmbience();
+      const playBtn = document.getElementById('s2-play-btn');
+      if (!playBtn) return;
+      state.s2Index = 0;
+      state.s2Playing = true;
+      playBtn.textContent = 'PAUSE';
 
       const dots = document.getElementById('s2-dots');
       dots.innerHTML = GUESTS.map((_, i) => `
@@ -3301,7 +3308,7 @@ function restoreSavedCast() {
             indicted.add(item.guestIdx);
             const g = GUESTS[item.guestIdx];
             renderIndictmentBoard(indicted, item.guestIdx, deceased);
-            setN1Text('ACT II • THE GRAMOPHONE RECORD', `INDICTMENT indicted.sizeOF10`,item.speaker,`“{item.text}”`);
+            setN1Text('ACT II • THE GRAMOPHONE RECORD', `INDICTMENT ${indicted.size} OF 10`, item.speaker, `“${item.text}”`);
 
             renderN1Visual(`
               <div class="w-full max-w-md flex items-center gap-4 p-3.5 rounded-xl bg-[#130e0f] border border-crimson/60 shadow-xl">
@@ -3468,83 +3475,104 @@ function restoreSavedCast() {
     // 8. STAGE 04: DEATH CERTIFICATE (SILENT READING + HAUNTED WALTZ)
     // =========================================================================
     function initStage4DeathCertificate() {
-  const token = ++state.s4Token;
-  RadioEngine.setStormAmbience(0.12, 0.08, 0, 0.8);
-  RadioEngine.startDeathCertAmbience();
+      RadioEngine.setStormAmbience(0.12, 0.08, 0, 0.8);
+      RadioEngine.startDeathCertAmbience();
+      renderDeathCertificate(0);
+    }
 
-  // Auto-hide the leftover 10-certificate selector bar & next-cert button if still in HTML
-  const stage4 = document.getElementById('stage-4');
-  if (stage4) {
-    Array.from(stage4.children).forEach((child) => {
-      if (child.textContent.includes('ORDER OF DEATH') && !child.textContent.includes('CERTIFICATE OF DEATH')) {
-        child.classList.add('hidden');
+    window.renderDeathCertificate = function renderDeathCertificate(idx) {
+      const certs = ARCHIVE_DATA.deathCertificates || [];
+      if (!certs.length) return;
+      const token = ++state.s4Token;
+      state.certIdx = Math.max(0, Math.min(certs.length - 1, idx));
+      const cert = certs[state.certIdx];
+
+      const bar = document.getElementById('cert-selector-bar');
+      if (bar) {
+        bar.innerHTML = certs.map((c, i) => {
+          const active = i === state.certIdx;
+          const cls = active
+            ? 'bg-crimson/35 border-brass text-parchment font-bold shadow'
+            : 'bg-abyss/70 border-brass/20 text-parchment/65 hover:border-brass/50 hover:text-parchment';
+          return `<button onclick="renderDeathCertificate(${i})" class="px-2 py-1.5 rounded-lg border font-mono text-[9px] tracking-[0.1em] truncate transition ${cls}">${String(c.order).padStart(2, '0')}. ${c.shortLabel}</button>`;
+        }).join('');
       }
-    });
-    stage4.querySelectorAll('button').forEach((btn) => {
-      if (btn.textContent.includes('NEXT DEATH CERTIFICATE')) {
-        btn.classList.add('hidden');
+
+      const prevBtn = document.getElementById('cert-prev-btn');
+      const nextBtn = document.getElementById('cert-next-btn');
+      const ctaBtn = document.getElementById('cert-next-victim-cta');
+      if (prevBtn) {
+        prevBtn.disabled = state.certIdx === 0;
+        prevBtn.classList.toggle('opacity-40', state.certIdx === 0);
       }
-    });
-  }
-
-  const pBox = document.getElementById('cert-portrait-box');
-  if (pBox) pBox.innerHTML = renderNoirPortrait('marston', 'deceased');
-
-  const stamp = document.getElementById('cert-stamp');
-  if (stamp) {
-    stamp.classList.add('hidden');
-    setTimeout(() => {
-      if (state.stage === 4 && token === state.s4Token) stamp.classList.remove('hidden');
-    }, 450);
-  }
-
-  // Fill Verse 01 poem inside the Nursery Rhyme Exhibit box
-  const verseHtml = '“Ten little Indian boys went out to dine;<br />One choked his little self and then there were nine.”';
-  const rhymeEl = document.getElementById('cert-rhyme-verse') || document.getElementById('cert-rhyme');
-  if (rhymeEl) {
-    rhymeEl.innerHTML = verseHtml;
-  } else if (stage4) {
-    stage4.querySelectorAll('div').forEach((div) => {
-      if (div.textContent.includes('NURSERY RHYME EXHIBIT') && div.children.length <= 3) {
-        const p = div.querySelector('p');
-        if (p && !p.textContent.trim()) p.innerHTML = verseHtml;
+      const isLast = state.certIdx === certs.length - 1;
+      if (nextBtn) {
+        nextBtn.disabled = isLast;
+        nextBtn.classList.toggle('opacity-40', isLast);
       }
-    });
-  }
+      if (ctaBtn) ctaBtn.classList.toggle('hidden', isLast);
 
-  const narEl = document.getElementById('cert-narrative-lines');
-  const crimesEl = document.getElementById('cert-crimes-list');
-  if (narEl) narEl.innerHTML = '';
-  if (crimesEl) crimesEl.innerHTML = '';
+      const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+      setTxt('cert-case-no', `SOLDIER ISLAND INQUEST • CASE FILE NO. ${String(cert.order).padStart(2, '0')} / 10`);
+      setTxt('cert-stamp-text', cert.stamp);
+      setTxt('cert-fullname', cert.fullName);
+      setTxt('cert-datetime', cert.dateTime);
+      setTxt('cert-location', cert.location);
+      setTxt('cert-cause', cert.cause);
+      setTxt('cert-rhyme-tag', `NURSERY RHYME EXHIBIT • VERSE ${String(cert.order).padStart(2, '0')} / 10`);
+      setTxt('cert-rhyme-verse', cert.rhyme);
+      setTxt('cert-question-title', cert.questionTitle);
+      setTxt('cert-examiner', cert.examiner);
+      setTxt('cert-remaining', cert.remaining);
+      setTxt('cert-crimes-heading', cert.crimesHeading);
 
-  // Support both ARCHIVE_DATA.deathCertificate (old) and ARCHIVE_DATA.deathCertificates[0] (array)
-  const cert = ARCHIVE_DATA.deathCertificate
-    || (ARCHIVE_DATA.deathCertificates && ARCHIVE_DATA.deathCertificates[0]);
-  if (!cert) return;
+      const pBox = document.getElementById('cert-portrait-box');
+      if (pBox) pBox.innerHTML = renderNoirPortrait(cert.guestId, 'deceased');
 
-  cert.narrativeLines.forEach((line, idx) => {
-    setTimeout(() => {
-      if (state.stage !== 4 || token !== state.s4Token || !narEl) return;
-      const p = document.createElement('p');
-      p.className = 'chronicle-line';
-      p.textContent = line;
-      narEl.appendChild(p);
-    }, 500 + idx * 950);
-  });
+      const stamp = document.getElementById('cert-stamp');
+      if (stamp) {
+        stamp.classList.add('hidden');
+        setTimeout(() => {
+          if (state.stage === 4 && token === state.s4Token) stamp.classList.remove('hidden');
+        }, 350);
+      }
 
-  cert.criminalCounts.forEach((c, idx) => {
-    setTimeout(() => {
-      if (state.stage !== 4 || token !== state.s4Token || !crimesEl) return;
-      const card = document.createElement('div');
-      card.className = 'chronicle-line p-3.5 rounded-xl bg-abyss/85 border-l-4 border-l-crimson border border-brass/25 space-y-1';
-      card.innerHTML =
-        '<div class="font-mono text-[9px] tracking-[0.22em] text-red-400 font-bold">' + c.count + '</div>' +
-        '<div class="font-display text-sm font-bold text-brassLight">' + c.title + '</div>' +
-        '<p class="font-serif text-xs sm:text-[13px] text-parchment/85 leading-relaxed">' + c.detail + '</p>';
-      crimesEl.appendChild(card);
-    }, 1200 + idx * 850);
-  });
-}
+      const narEl = document.getElementById('cert-narrative-lines');
+      const crimesEl = document.getElementById('cert-crimes-list');
+      if (narEl) narEl.innerHTML = '';
+      if (crimesEl) crimesEl.innerHTML = '';
+
+      cert.narrativeLines.forEach((line, i) => {
+        setTimeout(() => {
+          if (state.stage !== 4 || token !== state.s4Token || !narEl) return;
+          const p = document.createElement('p');
+          p.className = 'chronicle-line';
+          p.textContent = line;
+          narEl.appendChild(p);
+        }, 300 + i * 650);
+      });
+
+      cert.criminalCounts.forEach((c, i) => {
+        setTimeout(() => {
+          if (state.stage !== 4 || token !== state.s4Token || !crimesEl) return;
+          const card = document.createElement('div');
+          card.className = 'chronicle-line p-3.5 rounded-xl bg-abyss/85 border-l-4 border-l-crimson border border-brass/25 space-y-1';
+          card.innerHTML =
+            '<div class="font-mono text-[9px] tracking-[0.22em] text-red-400 font-bold">' + c.count + '</div>' +
+            '<div class="font-display text-sm font-bold text-brassLight">' + c.title + '</div>' +
+            '<p class="font-serif text-xs sm:text-[13px] text-parchment/85 leading-relaxed">' + c.detail + '</p>';
+          crimesEl.appendChild(card);
+        }, 700 + i * 550);
+      });
+    };
+
+    window.stepDeathCertificate = function stepDeathCertificate(delta) {
+      const certs = ARCHIVE_DATA.deathCertificates || [];
+      const next = (state.certIdx || 0) + delta;
+      if (next >= 0 && next < certs.length) {
+        window.renderDeathCertificate(next);
+      }
+    };
     // =========================================================================
     // 9. STAGE 05: THE ISLAND CHRONICLE (VICTIMS #2 TO #10)
     // =========================================================================
@@ -3647,6 +3675,49 @@ function renderChronicleChapter(idx, playSfx = true) {
     else if (ch.sfx === 'silence') { RadioEngine.stopDossierAmbience(); RadioEngine.setStormAmbience(0.08, 0.14, 0, 0.8); }
   }
 }
+
+    window.stepChronicle = function stepChronicle(delta) {
+      if (state.c5Timer) {
+        clearInterval(state.c5Timer);
+        state.c5Timer = null;
+      }
+      state.c5AutoPlay = false;
+      const autoBtn = document.getElementById('c5-autoplay-btn');
+      if (autoBtn) autoBtn.textContent = 'AUTO-PLAY';
+      renderChronicleChapter(state.c5Index + delta, true);
+    };
+
+    window.toggleChronicleAutoPlay = function toggleChronicleAutoPlay() {
+      const autoBtn = document.getElementById('c5-autoplay-btn');
+      state.c5AutoPlay = !state.c5AutoPlay;
+      if (autoBtn) autoBtn.textContent = state.c5AutoPlay ? 'STOP AUTO' : 'AUTO-PLAY';
+
+      if (state.c5AutoPlay) {
+        if (state.c5Timer) clearInterval(state.c5Timer);
+        state.c5Timer = setInterval(() => {
+          if (state.stage !== 5 || !state.c5AutoPlay) {
+            clearInterval(state.c5Timer);
+            state.c5Timer = null;
+            return;
+          }
+          if (state.c5Index < CHRONICLE_CHAPTERS.length - 1) {
+            renderChronicleChapter(state.c5Index + 1, true);
+          } else {
+            state.c5AutoPlay = false;
+            if (autoBtn) autoBtn.textContent = 'AUTO-PLAY';
+            clearInterval(state.c5Timer);
+            state.c5Timer = null;
+          }
+        }, 5500);
+      } else if (state.c5Timer) {
+        clearInterval(state.c5Timer);
+        state.c5Timer = null;
+      }
+    };
+
+    // =========================================================================
+    // 10. STAGE 06: EPILOGUE — SCOTLAND YARD & WARGRAVE'S CONFESSION
+    // =========================================================================
 
     // =========================================================================
     // 10. STAGE 06: EPILOGUE — SCOTLAND YARD & WARGRAVE'S CONFESSION
